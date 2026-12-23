@@ -1,0 +1,627 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>卡通明星宇宙</title>
+    <meta name="description" content="卡通明星宇宙课程设计：浏览海绵宝宝、熊出没、小马宝莉、初音未来、猪猪侠与加菲猫的角色资料和图集。">
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="assets/vendor/fontawesome/css/all.min.css">
+</head>
+<body>
+    <div class="stars"></div>
+    <div class="twinkling"></div>
+    
+    <div class="container">
+        <header>
+            <div class="logo">
+                <i class="fas fa-star"></i>
+                <h1>卡通明星宇宙</h1>
+                <i class="fas fa-star"></i>
+            </div>
+            <div class="search-box" role="search">
+                <label class="sr-only" for="search-input">搜索角色</label>
+                <input id="search-input" type="search" placeholder="输入角色名称，例如：加菲猫" autocomplete="off">
+                <button id="search-btn" type="button" aria-label="搜索角色">
+                    <i class="fas fa-search"></i>
+                    搜索
+                </button>
+            </div>
+        </header>
+
+        <div class="content-container">
+            <nav class="character-nav">
+                <div class="nav-header">
+                    <h3><i class="fas fa-bars"></i> 角色导航</h3>
+                    <div class="theme-toggle">
+                        <span>暗黑模式</span>
+                        <label class="switch">
+                            <input type="checkbox" id="theme-switch">
+                            <span class="slider round"></span>
+                        </label>
+                    </div>
+                </div>
+                <ul>
+                    <li class="active" data-target="spongebob">
+                        <div class="nav-icon" style="background-color: #FFD700;">
+                            <i class="fas fa-face-smile"></i>
+                        </div>
+                        <div class="nav-text">
+                            <span>海绵宝宝</span>
+                            <small>比奇堡的快乐厨师</small>
+                        </div>
+                        <div class="nav-badge">New</div>
+                    </li>
+                    <li data-target="boonie-bears">
+                        <div class="nav-icon" style="background-color: #8B4513;">
+                            <i class="fas fa-paw"></i>
+                        </div>
+                        <div class="nav-text">
+                            <span>熊出没</span>
+                            <small>森林守护者</small>
+                        </div>
+                       
+                    </li>
+                    <li data-target="my-little-pony">
+                        <div class="nav-icon" style="background-color: #FF69B4;">
+                            <i class="fas fa-horse-head"></i>
+                        </div>
+                        <div class="nav-text">
+                            <span>小马宝莉</span>
+                            <small>友谊的魔法</small>
+                        </div>
+                      
+                    </li>
+                    <li data-target="hatsune-miku">
+                        <div class="nav-icon" style="background-color: #00BFFF;">
+                            <i class="fas fa-music"></i>
+                        </div>
+                        <div class="nav-text">
+                            <span>初音未来</span>
+                            <small>虚拟歌姬</small>
+                        </div>
+                      
+                    </li>
+                    <li data-target="gg-bond">
+                        <div class="nav-icon" style="background-color: #FF6347;">
+                            <i class="fas fa-piggy-bank"></i>
+                        </div>
+                        <div class="nav-text">
+                            <span>猪猪侠</span>
+                            <small>超级英雄猪</small>
+                        </div>
+                     
+                    </li>
+                    <li data-target="garfield">
+                        <div class="nav-icon" style="background-color: #FF8C00;">
+                            <i class="fas fa-cat"></i>
+                        </div>
+                        <div class="nav-text">
+                            <span>加菲猫</span>
+                            <small>懒惰的美食家</small>
+                        </div>
+                   
+                    </li>
+                </ul>
+                <div class="nav-footer">
+                    <button id="random-btn"><i class="fas fa-random"></i> 随机角色</button>
+                </div>
+            </nav>
+
+            <main>
+                <div class="character-content active" id="spongebob">
+                    <div class="content-header">
+                        <h2>海绵宝宝 <span class="character-tag" style="background-color: #FFD700;">搞笑</span></h2>
+                        <div class="character-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.5</span>
+                        </div>
+                    </div>
+                    <div class="content-body">
+                        <div class="character-image">
+                            <img src="assets/images/f7d0e9f828a91330d39b95c146b08f2.jpg" alt="海绵宝宝" class="main-image">
+                            <div class="image-thumbnails">
+                                <img src="assets/images/a6e705608dafa73a47374208bd863d7.jpg" alt="海绵宝宝1">
+                                <img src="assets/images/4f0e7906d3be9f8debdd647f3e82f69.jpg" alt="海绵宝宝2">
+                                <img src="assets/images/bf6012e92e8c7c059e894c1c239d26a.jpg" alt="海绵宝宝3">
+                            </div>
+                        </div>
+                        <div class="character-info">
+                            <div class="info-tabs">
+                                <button class="tab-btn active" data-tab="about">关于</button>
+                                <button class="tab-btn" data-tab="facts">趣闻</button>
+                                <button class="tab-btn" data-tab="gallery">图集</button>
+                            </div>
+                            <div class="tab-content active" data-tab="about">
+                                <p>海绵宝宝是美国动画系列《海绵宝宝》中的主角，他是一块黄色的方形海绵，生活在太平洋海底的城市比奇堡。海绵宝宝性格乐观开朗，在蟹堡王餐厅担任厨师，与他的好朋友派大星、章鱼哥和松鼠珊迪一起经历各种有趣的冒险。</p>
+                                <p>海绵宝宝以其独特的笑声和积极的生活态度深受全球观众的喜爱，成为尼克国际儿童频道的标志性角色之一。</p>
+                                <div class="character-stats">
+                                    <div class="stat-item">
+                                        <span>首次登场</span>
+                                        <strong>1999年</strong>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span>创作者</span>
+                                        <strong>史蒂芬·海伦伯格</strong>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span>配音</span>
+                                        <strong>汤姆·肯尼</strong>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-content" data-tab="facts">
+                                <ul class="fun-facts">
+                                    <li><i class="fas fa-check-circle"></i> 海绵宝宝的原始名字是"海绵男孩"，但因为这个名字已经被一个拖把品牌注册，所以改名为"海绵宝宝"。</li>
+                                    <li><i class="fas fa-check-circle"></i> 海绵宝宝的笑声是配音演员汤姆·肯尼模仿海豚的声音创造的。</li>
+                                    <li><i class="fas fa-check-circle"></i> 海绵宝宝在2002年成为尼克国际儿童频道收视率最高的节目。</li>
+                                    <li><i class="fas fa-check-circle"></i> 海绵宝宝的角色设计灵感来源于真正的海洋海绵，但为了可爱而设计成了方形。</li>
+                                </ul>
+                            </div>
+                            <div class="tab-content" data-tab="gallery">
+                                <div class="gallery-grid">
+                                    <div class="gallery-item" style="background-color: #FFD700;"><img src="assets/images/4e70f3f89af554a5d651fb6ac5bdce7.jpg" alt="熊出没1"></div>
+                                    <div class="gallery-item" style="background-color: #FFEEAA;"><img src="assets/images/61e301b279d4e8567c10db1ff22259c.jpg" alt="熊出没1"></div>
+                                    <div class="gallery-item" style="background-color: #FFCC00;"><img src="assets/images/4832cbfd815b76ba87c3e27de8b141b.jpg" alt="熊出没1"></div>
+                                    <div class="gallery-item" style="background-color: #FFEECC;"><img src="assets/images/6717a254877dae57e7a056ae66f41e7.jpg" alt="熊出没1"></div>
+                                    <div class="gallery-item" style="background-color: #FFDD77;"><img src="assets/images/ebabb36af5abc100627dca0c94d6a0e.jpg" alt="熊出没1"></div>
+                                    <div class="gallery-item" style="background-color: #FFBB33;"><img src="assets/images/84707caa9faf3fbcf598d121928e950.jpg" alt="熊出没1"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-footer">
+                        <button class="like-btn"><i class="far fa-heart"></i> 喜欢</button>
+                        <button class="share-btn"><i class="fas fa-share-alt"></i> 分享</button>
+                        <div class="social-share">
+                            <i class="fab fa-weibo"></i>
+                            <i class="fab fa-qq"></i>
+                            <i class="fab fa-weixin"></i>
+                            <i class="fab fa-bilibili"></i>
+                        </div>
+                    </div>
+                </div>
+                <div class="character-content" id="boonie-bears">
+                    <div class="content-header">
+                        <h2>熊出没 <span class="character-tag" style="background-color: #8B4513;">冒险</span></h2>
+                        <div class="character-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>4.0</span>
+                        </div>
+                    </div>
+                    <div class="content-body">
+                        <div class="character-image">
+                            <img src="assets/images/熊出没.jpg" alt="熊出没" class="main-image">
+                            <div class="image-thumbnails">
+                                <img src="assets/images/熊出没1.png" alt="熊出没1">
+                                <img src="assets/images/熊出没2.png" alt="熊出没2">
+                                <img src="assets/images/熊出没3.jpg" alt="熊出没3">
+                            </div>
+                        </div>
+                        <div class="character-info">
+                            <div class="info-tabs">
+                                <button class="tab-btn active" data-tab="about">关于</button>
+                                <button class="tab-btn" data-tab="facts">趣闻</button>
+                                <button class="tab-btn" data-tab="gallery">图集</button>
+                            </div>
+                            <div class="tab-content active" data-tab="about">
+                                <p>《熊出没》是中国原创动画系列，讲述了两只熊——熊大和熊二与伐木工光头强之间发生的搞笑又温馨的故事。故事发生在东北原始森林中，熊兄弟为了保护自己的家园，与光头强斗智斗勇。</p>
+                                <p>该动画自2012年首播以来深受中国儿童喜爱，并衍生出多部电影和周边产品。</p>
+                                <div class="character-stats">
+                                    <div class="stat-item">
+                                        <span>首次登场</span>
+                                        <strong>2012年</strong>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span>制作公司</span>
+                                        <strong>华强方特</strong>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span>类型</span>
+                                        <strong>喜剧/冒险</strong>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-content" data-tab="facts">
+                                <ul class="fun-facts">
+                                    <li><i class="fas fa-check-circle"></i> 熊大和熊二的原型是亚洲黑熊，这是中国东北地区常见的熊类。</li>
+                                    <li><i class="fas fa-check-circle"></i> 光头强的角色设计灵感来源于中国东北的伐木工人形象。</li>
+                                    <li><i class="fas fa-check-circle"></i> 《熊出没》系列电影多次成为中国春节档动画电影的票房冠军。</li>
+                                    <li><i class="fas fa-check-circle"></i> 动画中加入了大量中国东北方言元素，增强了地域特色。</li>
+                                </ul>
+                            </div>
+                            <div class="tab-content" data-tab="gallery">
+                                <div class="gallery-grid">
+                                    <div class="gallery-item" style="background-color: #8B4513;"><img src="assets/images/微信图片_20250510175001.jpg" alt="熊出没1"></div>
+                                    <div class="gallery-item" style="background-color: #A0522D;"><img src="assets/images/微信图片_20250510175007.jpg" alt="熊出没3"></div>
+                                    <div class="gallery-item" style="background-color: #D2691E;"><img src="assets/images/微信图片_20250510175010.jpg" alt="熊出没3"></div>
+                                    <div class="gallery-item" style="background-color: #CD853F;"><img src="assets/images/微信图片_20250510175014.jpg" alt="熊出没3"></div>
+                                    <div class="gallery-item" style="background-color: #F4A460;"><img src="assets/images/微信图片_20250510175018.jpg" alt="熊出没3"></div>
+                                    <div class="gallery-item" style="background-color: #DEB887;"><img src="assets/images/微信图片_20250510175022.jpg" alt="熊出没3"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-footer">
+                        <button class="like-btn"><i class="far fa-heart"></i> 喜欢</button>
+                        <button class="share-btn"><i class="fas fa-share-alt"></i> 分享</button>
+                        <div class="social-share">
+                            <i class="fab fa-weibo"></i>
+                            <i class="fab fa-qq"></i>
+                            <i class="fab fa-weixin"></i>
+                            <i class="fab fa-bilibili"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 小马宝莉内容 -->
+                <div class="character-content" id="my-little-pony">
+                    <div class="content-header">
+                        <h2>小马宝莉 <span class="character-tag" style="background-color: #FF69B4;">友谊</span></h2>
+                        <div class="character-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>5.0</span>
+                        </div>
+                    </div>
+                    <div class="content-body">
+                        <div class="character-image">
+                            <img src="assets/images/微信图片_20250510173329.png" alt="小马宝莉" class="main-image">
+                            <div class="image-thumbnails">
+                                <img src="assets/images/微信图片_20250510173405.png" alt="小马宝莉1">
+                                <img src="assets/images/微信图片_20250510173411.png" alt="小马宝莉2">
+                                <img src="assets/images/微信图片_20250510173425.png" alt="小马宝莉3">
+                            </div>
+                        </div>
+                        <div class="character-info">
+                            <div class="info-tabs">
+                                <button class="tab-btn active" data-tab="about">关于</button>
+                                <button class="tab-btn" data-tab="facts">趣闻</button>
+                                <button class="tab-btn" data-tab="gallery">图集</button>
+                            </div>
+                            <div class="tab-content active" data-tab="about">
+                                <p>《小马宝莉》是美国孩之宝公司推出的动画系列，讲述了一群拥有魔法的小马在友谊王国Equestria的冒险故事。主角暮光闪闪和她的朋友们通过友谊的力量解决各种问题。</p>
+                                <p>该系列因其精美的动画、丰富的角色塑造和积极向上的主题在全球范围内获得了广泛的粉丝群体，包括大量成年观众。</p>
+                                <div class="character-stats">
+                                    <div class="stat-item">
+                                        <span>首次登场</span>
+                                        <strong>2010年</strong>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span>创作者</span>
+                                        <strong>劳伦·浮士德</strong>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span>类型</span>
+                                        <strong>奇幻/喜剧</strong>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-content" data-tab="facts">
+                                <ul class="fun-facts">
+                                    <li><i class="fas fa-check-circle"></i> 小马宝莉的粉丝群体被称为"Bronies"，其中很多是成年男性粉丝。</li>
+                                    <li><i class="fas fa-check-circle"></i> 每匹小马的可爱标记(Cutie Mark)都是独一无二的，代表他们的特殊天赋。</li>
+                                    <li><i class="fas fa-check-circle"></i> 小马宝莉的动画风格受到日本动画的影响，特别是大眼睛的设计。</li>
+                                    <li><i class="fas fa-check-circle"></i> 该系列的音乐剧集和歌曲获得了广泛好评，甚至有粉丝音乐会。</li>
+                                </ul>
+                            </div>
+                            <div class="tab-content" data-tab="gallery">
+                                <div class="gallery-grid">
+                                    <div class="gallery-item" style="background-color: #FF69B4;"><img src="assets/images/微信图片_20250510164259.jpg" alt="柔柔"></div>
+                                    <div class="gallery-item" style="background-color: #FFB6C1;"><img src="assets/images/微信图片_20250510164348.jpg" alt="柔柔"></div>
+                                    <div class="gallery-item" style="background-color: #DB7093;"><img src="assets/images/微信图片_20250510164404.jpg" alt="柔柔"></div>
+                                    <div class="gallery-item" style="background-color: #FFC0CB;"><img src="assets/images/微信图片_20250510164413.jpg" alt="柔柔"></div>
+                                    <div class="gallery-item" style="background-color: #FF1493;"><img src="assets/images/微信图片_20250510164424.jpg" alt="柔柔"></div>
+                                    <div class="gallery-item" style="background-color: #FF82AB;"><img src="assets/images/微信图片_20250510164436.jpg" alt="柔柔"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-footer">
+                        <button class="like-btn"><i class="far fa-heart"></i> 喜欢</button>
+                        <button class="share-btn"><i class="fas fa-share-alt"></i> 分享</button>
+                        <div class="social-share">
+                            <i class="fab fa-weibo"></i>
+                            <i class="fab fa-qq"></i>
+                            <i class="fab fa-weixin"></i>
+                            <i class="fab fa-bilibili"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 初音未来内容 -->
+                <div class="character-content" id="hatsune-miku">
+                    <div class="content-header">
+                        <h2>初音未来 <span class="character-tag" style="background-color: #00BFFF;">音乐</span></h2>
+                        <div class="character-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <span>5.0</span>
+                        </div>
+                    </div>
+                    <div class="content-body">
+                        <div class="character-image">
+                            <img src="assets/images/981928a9abe5a5da71ad24eda3bc0fa4_.jpg" alt="初音未来" class="main-image">
+                            <div class="image-thumbnails">
+                                <img src="assets/images/0d662f3814614b2fc82ae29dea22c10f_.jpg" alt="初音未来1">
+                                <img src="assets/images/4105b200989faafb6fc5e20411f32bc.jpg" alt="初音未来2">
+                                <img src="assets/images/da6e5bff960557da5e3ea4f414dae03.jpg" alt="初音未来3">
+                            </div>
+                        </div>
+                        <div class="character-info">
+                            <div class="info-tabs">
+                                <button class="tab-btn active" data-tab="about">关于</button>
+                                <button class="tab-btn" data-tab="facts">趣闻</button>
+                                <button class="tab-btn" data-tab="gallery">图集</button>
+                            </div>
+                            <div class="tab-content active" data-tab="about">
+                                <p>初音未来是由Crypton Future Media开发的VOCALOID2语音合成软件的虚拟歌手形象，角色设计由KEI完成。她有着标志性的蓝绿色双马尾，是世界上最知名的虚拟偶像之一。</p>
+                                <p>初音未来不仅是一个软件，更成为了一个文化现象，全球粉丝为其创作了大量歌曲、插画和视频，并举办了多场全息投影演唱会。</p>
+                                <div class="character-stats">
+                                    <div class="stat-item">
+                                        <span>首次登场</span>
+                                        <strong>2007年</strong>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span>开发公司</span>
+                                        <strong>Crypton Future Media</strong>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span>声源</span>
+                                        <strong>藤田咲</strong>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-content" data-tab="facts">
+                                <ul class="fun-facts">
+                                    <li><i class="fas fa-check-circle"></i> 初音未来的名字意为"最初的未来"，象征着她是第一个面向消费者的VOCALOID角色。</li>
+                                    <li><i class="fas fa-check-circle"></i> 她曾在Lady Gaga的巡演中作为开场嘉宾亮相，成为首位与主流艺人合作的虚拟歌手。</li>
+                                    <li><i class="fas fa-check-circle"></i> 初音未来的全息演唱会技术开创了虚拟偶像表演的先河。</li>
+                                    <li><i class="fas fa-check-circle"></i> 全球粉丝为她创作的歌曲超过10万首，最著名的《千本樱》播放量超过1亿次。</li>
+                                </ul>
+                            </div>
+                            <div class="tab-content" data-tab="gallery">
+                                <div class="gallery-grid">
+                                    <div class="gallery-item" style="background-color: #00BFFF;"><img src="assets/images/074654f1635afd4624c8d9b85ef9ad6f_.jpg" alt="柔柔"></div>
+                                    <div class="gallery-item" style="background-color: #87CEFA;"><img src="assets/images/ee2ec3f007eb52e01ff1ae81fe9a9a46_.jpg" alt="柔柔"></div>
+                                    <div class="gallery-item" style="background-color: #1E90FF;"><img src="assets/images/2580398f530593962a4a5f12905e8a84_.jpg" alt="柔柔"></div>
+                                    <div class="gallery-item" style="background-color: #ADD8E6;"><img src="assets/images/1f5da9da2199ab0f0e54a212b38de8b.jpg" alt="柔柔"></div>
+                                    <div class="gallery-item" style="background-color: #4682B4;"><img src="assets/images/d4f1f2609ec6b7abac997543fec03d81_.jpg" alt="柔柔"></div>
+                                    <div class="gallery-item" style="background-color: #B0E0E6;"><img src="assets/images/a478b6212c92ab68f473d1a61c505fc.jpg" alt="柔柔"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-footer">
+                        <button class="like-btn"><i class="far fa-heart"></i> 喜欢</button>
+                        <button class="share-btn"><i class="fas fa-share-alt"></i> 分享</button>
+                        <div class="social-share">
+                            <i class="fab fa-weibo"></i>
+                            <i class="fab fa-qq"></i>
+                            <i class="fab fa-weixin"></i>
+                            <i class="fab fa-bilibili"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 猪猪侠内容 -->
+                <div class="character-content" id="gg-bond">
+                    <div class="content-header">
+                        <h2>猪猪侠 <span class="character-tag" style="background-color: #FF6347;">英雄</span></h2>
+                        <div class="character-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="far fa-star"></i>
+                            <span>4.0</span>
+                        </div>
+                    </div>
+                    <div class="content-body">
+                        <div class="character-image">
+                            <img src="assets/images/1790481fd3488a81af2a9279d7a198b.jpg" alt="猪猪侠" class="main-image">
+                            <div class="image-thumbnails">
+                                <img src="assets/images/d25b2f2c74374c23d9ca774a75469e0.jpg" alt="猪猪侠1">
+                                <img src="assets/images/872a170c0dd0c21227fd26905c693d1.jpg" alt="猪猪侠2">
+                                <img src="assets/images/41cf9608ac98b7d8bed185da39238d3.jpg" alt="猪猪侠3">
+                            </div>
+                        </div>
+                        <div class="character-info">
+                            <div class="info-tabs">
+                                <button class="tab-btn active" data-tab="about">关于</button>
+                                <button class="tab-btn" data-tab="facts">趣闻</button>
+                                <button class="tab-btn" data-tab="gallery">图集</button>
+                            </div>
+                            <div class="tab-content active" data-tab="about">
+                                <p>猪猪侠是中国原创动画系列《猪猪侠》的主角，是一只穿着红色超人服装的小猪，拥有各种高科技装备和变身能力。他与伙伴们一起对抗邪恶势力，保护童话世界的和平。</p>
+                                <p>该系列自2005年首播以来，已成为中国最受欢迎的儿童动画之一，并推出了多部电影和舞台剧。</p>
+                                <div class="character-stats">
+                                    <div class="stat-item">
+                                        <span>首次登场</span>
+                                        <strong>2005年</strong>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span>制作公司</span>
+                                        <strong>咏声动漫</strong>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span>类型</span>
+                                        <strong>动作/喜剧</strong>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-content" data-tab="facts">
+                                <ul class="fun-facts">
+                                    <li><i class="fas fa-check-circle"></i> 猪猪侠最初的设计灵感来源于中国传统年画中的小猪形象。</li>
+                                    <li><i class="fas fa-check-circle"></i> 猪猪侠的变身口号"超级棒棒糖"成为许多中国儿童的口头禅。</li>
+                                    <li><i class="fas fa-check-circle"></i> 该系列动画曾获得中国动漫"金猴奖"等多个奖项。</li>
+                                    <li><i class="fas fa-check-circle"></i> 猪猪侠的形象随着系列发展不断进化，从最初的2D动画逐渐发展为3D动画。</li>
+                                </ul>
+                            </div>
+                            <div class="tab-content" data-tab="gallery">
+                                <div class="gallery-grid">
+                                    <div class="gallery-item" style="background-color: #FF6347;"> <img src="assets/images/微信图片_20250510173954.jpg" alt="猪猪侠1"></div>
+                                    <div class="gallery-item" style="background-color: #FF7F50;"> <img src="assets/images/微信图片_20250510174004.jpg" alt="猪猪侠1"></div>
+                                    <div class="gallery-item" style="background-color: #FF4500;"> <img src="assets/images/微信图片_20250510174011.jpg" alt="猪猪侠1"></div>
+                                    <div class="gallery-item" style="background-color: #FF8C00;"> <img src="assets/images/微信图片_20250510174019.jpg" alt="猪猪侠1"></div>
+                                    <div class="gallery-item" style="background-color: #FFA07A;"> <img src="assets/images/微信图片_20250510174034.jpg" alt="猪猪侠1"></div>
+                                    <div class="gallery-item" style="background-color: #CD5C5C;"> <img src="assets/images/微信图片_20250510174047.jpg" alt="猪猪侠1"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-footer">
+                        <button class="like-btn"><i class="far fa-heart"></i> 喜欢</button>
+                        <button class="share-btn"><i class="fas fa-share-alt"></i> 分享</button>
+                        <div class="social-share">
+                            <i class="fab fa-weibo"></i>
+                            <i class="fab fa-qq"></i>
+                            <i class="fab fa-weixin"></i>
+                            <i class="fab fa-bilibili"></i>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- 加菲猫内容 -->
+                <div class="character-content" id="garfield">
+                    <div class="content-header">
+                        <h2>加菲猫 <span class="character-tag" style="background-color: #FF8C00;">懒惰</span></h2>
+                        <div class="character-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                            <span>4.5</span>
+                        </div>
+                    </div>
+                    <div class="content-body">
+                        <div class="character-image">
+                            <img src="assets/images/5c7050c30ff599494907b93559edd21.jpg" alt="加菲猫" class="main-image">
+                            <div class="image-thumbnails">
+                                <img src="assets/images/17abfac759925d0951f04dc43bc8acf.jpg" alt="加菲猫1">
+                                <img src="assets/images/b73b0cae4343e71adfe74bb0658c1ee.jpg" alt="加菲猫2">
+                                <img src="assets/images/e24736bf70a60539f4fb814f1136849.jpg" alt="加菲猫3">
+                            </div>
+                        </div>
+                        <div class="character-info">
+                            <div class="info-tabs">
+                                <button class="tab-btn active" data-tab="about">关于</button>
+                                <button class="tab-btn" data-tab="facts">趣闻</button>
+                                <button class="tab-btn" data-tab="gallery">图集</button>
+                            </div>
+                            <div class="tab-content active" data-tab="about">
+                                <p>加菲猫是美国漫画家吉姆·戴维斯创作的漫画系列《加菲猫》的主角，是一只橙色、胖胖的虎斑猫，以其懒惰、贪吃和讽刺幽默的性格闻名。加菲猫最喜欢吃千层面，讨厌星期一和运动。</p>
+                                <p>自1978年首次亮相以来，加菲猫已成为全球最知名的卡通猫形象之一，衍生出多部动画系列和电影。</p>
+                                <div class="character-stats">
+                                    <div class="stat-item">
+                                        <span>首次登场</span>
+                                        <strong>1978年</strong>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span>创作者</span>
+                                        <strong>吉姆·戴维斯</strong>
+                                    </div>
+                                    <div class="stat-item">
+                                        <span>特点</span>
+                                        <strong>懒惰/贪吃/幽默</strong>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="tab-content" data-tab="facts">
+                                <ul class="fun-facts">
+                                    <li><i class="fas fa-check-circle"></i> 加菲猫的名字来源于吉姆·戴维斯的祖父詹姆斯·加菲尔德·戴维斯。</li>
+                                    <li><i class="fas fa-check-circle"></i> 加菲猫的体重在漫画中经常变化，但官方设定约为15磅(约6.8公斤)。</li>
+                                    <li><i class="fas fa-check-circle"></i> 加菲猫是吉尼斯世界纪录中"最广泛发行的漫画系列"保持者。</li>
+                                    <li><i class="fas fa-check-circle"></i> 加菲猫讨厌蜘蛛，因为吉姆·戴维斯本人也害怕蜘蛛。</li>
+                                </ul>
+                            </div>
+                            <div class="tab-content" data-tab="gallery">
+                                <div class="gallery-grid">
+                                    <div class="gallery-item" style="background-color: #FF8C00;"><img src="assets/images/8225edee48471a71237db50938d7a36.jpg" alt="猪猪侠1"></div>
+                                    <div class="gallery-item" style="background-color: #FFA500;"><img src="assets/images/59752c69b36f1d753dc51426c534f84.jpg" alt="猪猪侠1"></div>
+                                    <div class="gallery-item" style="background-color: #FFD700;"><img src="assets/images/05a3b2a1e2a85209f48f918a8bdcda5.jpg" alt="猪猪侠1"></div>
+                                    <div class="gallery-item" style="background-color: #FFE4B5;"><img src="assets/images/8a13758ebe796e5930810121d57532b.jpg" alt="猪猪侠1"></div>
+                                    <div class="gallery-item" style="background-color: #DAA520;"><img src="assets/images/2b5cea13a297d7535a7709fdf7f9dc5.jpg" alt="猪猪侠1"></div>
+                                    <div class="gallery-item" style="background-color: #F0E68C;"><img src="assets/images/c628187db97a43d95e41f0108b2c9ec.jpg" alt="猪猪侠1"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="content-footer">
+                        <button class="like-btn"><i class="far fa-heart"></i> 喜欢</button>
+                        <button class="share-btn"><i class="fas fa-share-alt"></i> 分享</button>
+                        <div class="social-share">
+                            <i class="fab fa-weibo"></i>
+                            <i class="fab fa-qq"></i>
+                            <i class="fab fa-weixin"></i>
+                            <i class="fab fa-bilibili"></i>
+                        </div>
+                    </div>
+                </div>
+
+            </main>
+
+        </div>
+
+        <footer>
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>关于我们</h4>
+                    <p>卡通明星宇宙是一个致力于展示全球最受欢迎卡通角色的平台，为卡通爱好者提供丰富的角色信息和互动体验。</p>
+                </div>
+                <div class="footer-section">
+                    <h4>快速链接</h4>
+                    <ul>
+                        <li><a href="#">首页</a></li>
+                        <li><a href="#">角色列表</a></li>
+                        <li><a href="#">最新动态</a></li>
+                        <li><a href="#">联系我们</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>订阅通讯</h4>
+                    <form id="newsletter-form">
+                        <input type="email" placeholder="您的邮箱地址" required>
+                        <button type="submit">订阅</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>© 2023 卡通明星宇宙 | 设计制作：卡通爱好者团队</p>
+                <div class="footer-social">
+                    <i class="fab fa-weibo"></i>
+                    <i class="fab fa-qq"></i>
+                    <i class="fab fa-weixin"></i>
+                    <i class="fab fa-bilibili"></i>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <div class="modal" id="image-modal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="角色图片预览">
+        <span class="close-modal" role="button" tabindex="0" aria-label="关闭图片预览">&times;</span>
+        <img class="modal-content" id="modal-image">
+        <div class="modal-caption"></div>
+    </div>
+
+    <div class="notification" id="notification" role="status" aria-live="polite"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
