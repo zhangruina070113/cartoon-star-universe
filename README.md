@@ -29,7 +29,8 @@ python -m http.server 8765
 ```text
 .
 ├─ assets/
-│  ├─ images/                 # 课程设计图片资源
+│  ├─ images/                 # 课程设计原图
+│  ├─ web/                    # 网页使用的 WebP 图片，隐藏角色与图集按需加载
 │  └─ vendor/fontawesome/     # 本地 Font Awesome 样式与字体
 ├─ index.html                 # 页面入口
 ├─ script.js                  # 原生 JavaScript 交互
